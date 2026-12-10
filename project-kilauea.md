@@ -15,7 +15,6 @@ Because I chose this a limitation of the map would be seeing how big the smoke p
 
 
 Data sources
- NYC Department of Health and Mental Hygiene; U.S. Census Bureau. Map by Gabriel Stewart 09/04/2026. GEG 8, Riverside City College
  
 Landsat-8 image courtesy of the U.S.
 Geological Survey; Kilauea 2018 Lava Flow Extents courtesy of ESRI NASA, ERSI, TOMTOM, GARMIN, USGS, FAO,NOAA
