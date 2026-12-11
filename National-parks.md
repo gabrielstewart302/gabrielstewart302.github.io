@@ -1,0 +1,26 @@
+
+
+Explore the peaks of England’s Lake District National Park
+---
+
+![alt text](images/lake.png)
+
+
+
+---
+Lake District is famous for its mountainous terrain,
+formed by glaciers. The mountains in this area are also called "fells".
+
+This map shows all of the Lake District fells according to the Database of British and Irish Hills.
+The size of each triangle symbol corresponds to height: the larger the symbol, the taller the peak.
+The color of each symbol corresponds to prominence, or drop: the darker the symbol, the more
+prominent the peak.
+
+Scafell Pike is both the highest and the most prominent mountain in England. It has a height of 978
+meters, or 3,209 feet.
+Scafell Pike is part of an extinct volcano which was active more than 400 million years ago. It was also
+shaped by glacial erosion more than 20,000 years ago
+---
+Data sources 
+The database of British and Irish hills v18. Natural England copyright. contains ordinance survey data @ crown copyright and database right
+Edited by Gabriel Stewart, Moreno valley College November 12, 2026
