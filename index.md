@@ -1,4 +1,4 @@
-[Home](index.html) | [About](about-me.html) | [Resume](resume.html) |
+[Home](index.html) | [About](About-me.html) | [Resume](Resume.html) |
 [Kilauea](project-kilauea.html) | [NY-COVID](NYCcovid-19.html) |
 [Parks](National-parks.html) | [Wildfire](Us-wildlandfires.html)
 ---
