@@ -5,9 +5,8 @@
 
 # **Gabriel Stewart**
 
-**4276 Monticello ave**  
-**Riverside, CA, 92503**  
-**(951) 283-4192**  
+**Riverside CA**  
+
 **Jaguar302386@gmail.com**
 
 # **Objective**
