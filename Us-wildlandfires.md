@@ -21,3 +21,7 @@ The color is also important as it shows if the fire is still ongoing or 100% con
 
 Data sources
  courtesy of ESRI NASA, ERSI, TOMTOM, GARMIN, USGS, FAO,NOAA Made by Moreno Valley college student Gabriel Stewart Novermebr 21, 2026
+
+
+---
+[Back to all projects](index.html)
