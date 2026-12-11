@@ -25,3 +25,5 @@ One thing I would do differently with this map would be to include the surroundi
 Data sources
  NYC Department of Health and Mental Hygiene; U.S. Census Bureau. Map by Gabriel Stewart 09/04/2026. GEG 8, Riverside City College
  
+---
+[Back to all projects](index.html)
