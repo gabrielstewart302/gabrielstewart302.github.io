@@ -31,6 +31,12 @@ meters, or 3,209 feet.
 Scafell Pike is part of an extinct volcano which was active more than 400 million years ago. It was also
 shaped by glacial erosion more than 20,000 years ago
 ---
+
+We used different sublayers to group the different layers to show the size of the mountains by size and symbol shape. we also used color to distinguish the different areas in the same spot. We also separated using a table to show us the highest point in elevation. 
+the limitation of this map is all the layers and work imputed in this map overlaps and becomes confusing at times. 
+i would try to group the layers and put them in order to make it better.
+
+
 Data sources 
 The database of British and Irish hills v18. Natural England copyright. contains ordinance survey data @ crown copyright and database right
 Edited by Gabriel Stewart, Moreno valley College November 12, 2026
