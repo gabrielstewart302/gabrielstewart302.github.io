@@ -102,3 +102,7 @@ Fire academy certs 1 and 2
   ---
 
    [Resume 2026.pdf](https://github.com/user-attachments/files/36192578/Resume.2026.pdf)
+
+  ---
+  ---
+[Back to all projects](index.html)
