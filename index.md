@@ -18,5 +18,5 @@ This map shows the 8 best national parks in England
 This map show the current fires in the US
 ----
 ---
-[More about me](about-me.html) | [Resume](resume.html) |
+[More about me](about-me.md) | [Resume](resume.md) |
 (Gstewart302@gmail.com)
