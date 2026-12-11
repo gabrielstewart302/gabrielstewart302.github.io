@@ -4,8 +4,8 @@
 ---
 
 ---
-# [Gabriel Stewart]
-[As of right now im working towards finishing my bachelors degree in Emergency management currently work in riverside county as an EMT providing EMS to others.]
+# Gabriel Stewart
+As of right now im working towards finishing my bachelors degree in Emergency management currently work in riverside county as an EMT providing EMS to others.
 ---
 ## Projects
 ### [Kilauea](project-kilauea.html)
