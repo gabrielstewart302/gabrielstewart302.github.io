@@ -19,7 +19,8 @@ For this picture we took a map of New York in 2020 using peak covid attributes a
 I decided to color code the case rates by zip code to show what area had the most cases. I also chose a scale of light to dark red to yellow to show the numbers easier for the reader to understand. 
 This map is limited to parts of New York and not any states or surrounding cities. Another limitation is fatalities. Case rates are great but someone wanting to know about covid and New York I think recorded deaths should be a top priority although I doubt anyone would ever give or get official numbers of that. 
 
-
+the limitations of this map is the timeline of each layer. Knowing the spread rates is great but with times is better. 
+One thing I would do differently with this map would be to include the surrounding areas furthering the research of the spread. 
 ---
 Data sources
  NYC Department of Health and Mental Hygiene; U.S. Census Bureau. Map by Gabriel Stewart 09/04/2026. GEG 8, Riverside City College
