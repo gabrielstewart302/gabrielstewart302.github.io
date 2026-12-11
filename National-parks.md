@@ -1,3 +1,7 @@
+[Home](index.html) | [About](about-me.html) | [Resume](resume.html) |
+[Kilauea](project-kilauea.html) | [NY-COVID](NYCcovid-19.html) |
+[Parks](National-parks.html) | [Wildfire](US-wildlandfires.html)
+---
 
 
 Explore the peaks of England’s Lake District National Park
