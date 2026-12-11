@@ -5,6 +5,11 @@
 
 
 This is a Map of the Current wild fires in the US 
+---
+**Tools:** [ArcGIS Pro, ArcGIS Online, QGIS, Excel]
+**Completed:** [ Novermebr 21, 2026]
+---
+
 ![alt text](images/uswildlandfires.png)
 ---
 
