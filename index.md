@@ -19,4 +19,4 @@ This map show the current fires in the US
 ----
 ---
 [More about me](about-me.html) | [Resume](resume.html) |
-[Email](Gstewart302@gmail.com)
+(Gstewart302@gmail.com)
