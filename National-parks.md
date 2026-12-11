@@ -6,6 +6,9 @@
 
 Explore the peaks of England’s Lake District National Park
 ---
+**Tools:** [ArcGIS Pro, ArcGIS Online, QGIS, Excel]
+**Completed:** [ November 12, 2026]
+---
 
 ![alt text](images/lake.png)
 
