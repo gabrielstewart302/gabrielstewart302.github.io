@@ -3,7 +3,11 @@
 [Parks](National-parks.html) | [Wildfire](US-wildlandfires.html)
 ---
 
-
+**Tools:** [ArcGIS Pro, ArcGIS Online, QGIS, Excel]
+**Completed:** [09/2026]
+---
+Kilauea Eruption 2018
+---
 ![alt text](images/kil.jpg)
 
 Kilauea Eruption 2018 shows what happen in Kilauea during the eruption phase as well as before and the aftermath
