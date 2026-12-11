@@ -16,7 +16,9 @@ This map shows the case count in NYC for the spread of covid 19
 This map shows the 8 best national parks in England 
 ### [Wildfire](US-wildlandfires.html)
 This map show the current fires in the US
-----
+
+
+
 ---
 [More about me](About-me.html) | [Resume](Resume.html) |
 ---
