@@ -3,7 +3,9 @@
 [Parks](National-parks.html) | [Wildfire](US-wildlandfires.html)
 ---
 
-
+**Tools:** [ArcGIS Pro, ArcGIS Online, QGIS, Excel]
+**Completed:** [09/04/2026]
+---
 2020 New York City covid 19 case rates
 
 ![alt text](/images/Lab2_Layout_stewart.png)
