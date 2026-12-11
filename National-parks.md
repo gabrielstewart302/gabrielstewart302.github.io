@@ -31,3 +31,30 @@ shaped by glacial erosion more than 20,000 years ago
 Data sources 
 The database of British and Irish hills v18. Natural England copyright. contains ordinance survey data @ crown copyright and database right
 Edited by Gabriel Stewart, Moreno valley College November 12, 2026
+
+Data sources
+---
+This story and web map were created by Gabriel Stewart in 2026 by following the tutorial series Cartographic creations with web maps
+Fells
+
+The Database of British and Irish Hills v18
+
+ National Parks
+
+ National Parks (England) - Overview 
+
+ National Parks
+
+ Natural England copyright. Contains Ordnance Survey data © Crown copyright and database right 2024
+
+ Lake 
+
+This resource is made available under the OpenGovernment Licence v3 (OGL) © Contains data supplied by UK Centre for Ecology &Hydrology. © Contains Ordnance Survey Data. Acknowledgement: Taylor, P.J. (2021). Spatialinventory of UK waterbodies. NERC EDS Environmental Information Data Centre(Dataset). https://doi.org/10.5285/b6b92ce3-dcd7-4f0b-8e43-e937ddf1d4eb
+
+ River 
+
+Crown Copyright and database right 2024
+
+Base Map
+
+ GB Light Grey, GB Hillshade, and GB Cartographic:Contains OS data © Crown Copyright and database right 2023 Contains data from OSZoomstack
